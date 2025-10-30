@@ -1,0 +1,45 @@
+/*para dar mais controle sobre a pagina comecei zerando as distancias */
+*{
+    border:0px;
+    padding: 0px;
+    margin: 0px;
+}
+/*usei o flex prapoder ajustar tudo com ais facilidade, junto com outros ajustes menores como botar bordas e cor de fundo*/
+body{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: cornsilk;
+    align-items: center;;
+    margin: 1rem;
+}
+/*como dito no Html e mais facil usar semantica no CSS, entao eu chamei a semantica e dei pequenos ajustes de espaçamento e direção*/
+header{
+    padding: 1rem;
+    margin: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+/* chamei a semantica e escoli a direção, cor de fundo, o tamanho da caixa, as bordas da caixa, e o formato da caixa*/
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 300px;
+    width: 300px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 5px;
+}
+/*padronizei os input's colocando caixas, a altura, a distancia entre os elemntos e o farmato deles*/
+input{
+    border: 1px solid black;
+    height: 30px;
+    margin: 15px;
+    border-radius: 5px;
+}
+/*quando o cursor passar por cima ele vai mudar e a cor tambem*/
+#acessar:hover{
+    background-color: green;
+    cursor: pointer;
+}

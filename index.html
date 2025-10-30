@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="style.css">
+    <!--pra da um contextualizada  essa tela é uma tela de loguin de um outro site que eu inclusive ja apresentei pro professor -->
+</head>
+<body>
+    <!--usei semantica pra dar uma estrutura legivel e é mais facil usar no CSS. Essa parte em especifica é mais simples, é so uma logo-->
+    <header>
+    <img src="imagem/AT.png" alt="logo type" width="150" height="150">
+    </header>
+    <!--essa parte é a mais importante, de novo usando semantica -->
+    <main>
+        <!--é usado input pro usuario poder botar suas informações e o placeholder pra dar um guia ao usuario-->
+    <p>Nome de usuário ou endereço de e-mail:</p>
+    <input type="text" placeholder=" digite aqui seu usuario">
+    <p>Senha:</p>
+    <input type="password" placeholder=" digite aqui sua senha">
+    <br>
+    <br>
+    <!--nessa parte resouvi borata algo que vi em outro site-->
+    <label for="">
+    <input type="checkbox" name="Lembre" id="lembre">
+    lembre-me
+    </label>
+  
+ 
+    <!--esse butão serve como uma confirmação de que você vai loga-->
+    <input type="button" value="acessar" id="acessar">
+
+    </main>
+
+    <script>
+
+        //essa parte so um aleta, pra incentivar o usuario
+        const botao = document.getElementById('acessar');
+
+        botao.addEventListener('click', function() {
+            alert('Bem-Vindo');
+        });
+
+    </script>
+</body>
+</html>
